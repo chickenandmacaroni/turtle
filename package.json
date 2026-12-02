@@ -1,0 +1,21 @@
+{
+  "name": "turtle",
+  "version": "1.0.0",
+  "description": "Turtle 🐢 — a slow-and-steady web proxy powered by Chemical",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "dependencies": {
+    "chemicaljs": "^3.3.0",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^5.1.1",
+    "svelte": "^5.59.2",
+    "vite": "^6.4.6"
+  }
+}
